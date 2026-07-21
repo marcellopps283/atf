@@ -9,6 +9,12 @@ from .core.bundle import ATFBundleManager
 from .adapters.antigravity import AntigravityAdapter
 from .adapters.claude import ClaudeCodeAdapter
 
+if hasattr(sys.stdout, "reconfigure"):
+    try:
+        sys.stdout.reconfigure(encoding="utf-8")
+    except Exception:
+        pass
+
 @click.group()
 def main():
     """ATF (Agent Thread Format) Command Line Tool."""

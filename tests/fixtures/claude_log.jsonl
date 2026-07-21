@@ -1,0 +1,4 @@
+{"id":"evt_0","role":"user","type":"message","timestamp":"2026-06-12T03:35:14Z","content":"Hello, please list files"}
+{"id":"evt_1","role":"assistant","type":"message","timestamp":"2026-06-12T03:35:15Z","content":[{"type":"thinking","thinking":"Listing directory files.","redacted":false},{"type":"tool_use","id":"tc_1","name":"ListFiles","input":{"path":"."}}]}
+{"id":"evt_2","role":"tool","type":"message","timestamp":"2026-06-12T03:35:16Z","content":[{"type":"tool_result","tool_use_id":"tc_1","is_error":false,"output":"[\"src\"]"}]}
+{"id":"evt_3","role":"assistant","type":"message","timestamp":"2026-06-12T03:35:17Z","content":[{"type":"text","text":"Listed files successfully."}],"usage":{"input_tokens":100,"output_tokens":50,"total_tokens":150}}

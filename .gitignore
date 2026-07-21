@@ -1,0 +1,26 @@
+# Python / Virtualenv
+.venv/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Media generation temp output
+demo_output/
+*.webm
+*.mp3
+*.wav
+
+# Operating System / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

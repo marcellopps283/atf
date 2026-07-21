@@ -1,0 +1,26 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "atf-cli"
+version = "0.1.0"
+description = "Agent Thread Format (ATF) CLI and SDK"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+dependencies = [
+    "pydantic>=2.6.0",
+    "click>=8.1.0",
+]
+
+[project.optional-dependencies]
+viewer = [
+    "streamlit>=1.30.0",
+]
+
+[project.scripts]
+atf = "atf.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/atf"]
